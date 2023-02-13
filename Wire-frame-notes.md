@@ -1,0 +1,6 @@
+Sketch description:
+
+The first frame shows the home page of the program along with its links to the other essential pages. The seconnd frame shows a list of client data and where to edit that data. The third frame shows the salon's current stock along with some data on each item in stock. The final frame shows a list of employee infromation and where to edit that data. The wire frame helps with planning by giving an example of how the frame of the program may look and how it might link to other parts of the program giving the programmer a better picture of what their making.
+
+diagram creation Process:
+First I read over the reading and my notes to get a better picture of the frame I was making then I used the website draw.io to create the wire frame. To begin with the wireframe I examined my sponsors old program and used that as a basis, focusing more on ease of use for the user. Afterwards I settled on using a size 16 font to make the wire frame's text easier to read. For colors I descided on a color scheme of green and grey with a light blue font for the salons name and a white background for important text and links. Finally I began making the box's, filling in text and linking the frames with lines. If anything needed more clarification I would make an arrow with text for the part in question.
