@@ -40,7 +40,6 @@
    The requirement meets the criteria from 5.2.7 by avoiding vague wording such as all or most. 
 
 ## Requirements attributes
-   Include at least the following attributes from 2.5.8: 
    Identification: flashing Light limitation.
    Stakeholder Priority: Medium
    Type: The requirement is a nonfunctional product requirement as the requirement refers to a nontangible requirement that the product must attain.
