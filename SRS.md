@@ -2,7 +2,7 @@
 - this can just be a heading 
 
 ## 1.1 Purpose 
-- content from Activity 6.3.3.4: your purpose statement from your Solution Statement section. 
+The current software is outdated and only runs on Windows 7 so new software is needed. New software must be created as our client security will be at risk if we continue using the current software. Finally, The old software contained features that were unnecessary or unused by our company, so the new one should not have these features to make the software easier to use for new hires.
 
 ## 1.2 Scope 
 - content from Activity 6.3.3.4: your Scope section including Product Name, Overview, Goals, and Out of Scope. 
