@@ -1,7 +1,7 @@
-#1.Introduction 
+#1. Introduction 
 - this can just be a heading 
 
-## 1.1Purpose 
+## 1.1 Purpose 
 - content from Activity 6.3.3.4: your purpose statement from your Solution Statement section. 
 
 ## 1.2 Scope 
@@ -9,20 +9,36 @@
 
 ## 1.3 Product overview - this can just be a heading
 
-### 1.3.1 Product perspective 
-- content from the Data Flow / Software Context Model assignment:  your Context Diagram and any nested diagrams, Constraint issues from Activity 6.3.3.5 and Activity 6.4.3.3
+### 1.3.1 Product Perspective 
+- content from the Data Flow / Software Context Model assignment:  your Context Diagram and any nested diagrams, 
+Constraint 1: The project shall not have bright coloring issues 
+Constraint 2: The project must run on Windows 10
+Constraint 3: The project will have a deadline of May 6th 2024
+constraints Activity 6.4.3.3
 
 ### 1.3.2 Product functions 
 - content from Activity 6.3.3.4: your Functions section
 
 ### 1.3.3 User characteristics 
-- content from Activity 6.3.3.2: the User Characteristics section of your User Characteristics page
+The users that will be using the product will have at least a high school education and have general knowledge of hair products. They will have minimal experience with technology and software. Finally, all users of the product will work for or own the hair salon Shear Image.
 
 ### 1.3.4 Limitations 
 - content from Activity 6.3.3.4: your Limitations page (issues labeled as limitation)
 
 ## 1.4 Definitions 
-- content from Activity 6.2.3.2: the Definitions section of your BRS plus any specialized terms that came up later in the process
+A business requirement is a high-level business objective of the producer
+
+An external interface requirement is a description of a connection between the software and a user, or another software and of hardware
+
+A functional requirement is a description of behavior the system will exhibit under certain conditions
+
+A nonfunctional requirement is a description of a property or characteristic that the system must exbibit a constraint
+
+A System requirement is a top-level requirement for a product that contains many subsystems
+
+A User Requirement A goal or task that specific classes of users must be able to perform with a system or a desired product attribute.
+
+A Business rule A policy, guideline, standard, or regulation that defines or constrains some aspect of the business. Not a software requirement, but the origin of several types of software requirements.
 
 # 2. References 
 29148-2018 Sections 5, 6, 7, 8, 9, and Annex B 
@@ -34,9 +50,6 @@ Stakeholder Needs and Requirements sebokwiki
 Software Requirements Engineering by Richard H. Thayer and Merlin Dorfman Details Access Chapters 1, 4 and 5 
 
 Swebok edited by Bourque Pierre and Dick E. Richard Chapter 1, 11, 13
-
-
-- content from Activity 6.2.3.2: the References section of your BRS plus any references used later in the process. Cite everything. 
 
 # 3. Specific requirements 
 - content from Activity 6.3.3.3 and 6.4.3.4: your set of requirements with Key, Summary, Description, (Issue) Type, Linked Issues, Priority, and Labels, in that order, plus content from the Use Case assignment: your use cases and use case diagram. 
@@ -50,5 +63,7 @@ Swebok edited by Bourque Pierre and Dick E. Richard Chapter 1, 11, 13
  - content from Activity 6.3.3.4: the Assumptions section of your Solution Statement page
 
 5.2 Acronyms and abbreviations
- - content from Activity 6.2.3.4-5: the Acronyms and abbreviations section of your BRS plus any acronyms and abbreviations used later in the process.
 
+Dev stands for developer.
+
+Business Requirements Specification (BRS)
