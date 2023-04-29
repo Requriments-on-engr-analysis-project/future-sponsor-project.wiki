@@ -5,7 +5,18 @@
 The current software is outdated and only runs on Windows 7 so new software is needed. New software must be created as our client security will be at risk if we continue using the current software. Finally, The old software contained features that were unnecessary or unused by our company, so the new one should not have these features to make the software easier to use for new hires.
 
 ## 1.2 Scope 
-- content from Activity 6.3.3.4: your Scope section including Product Name, Overview, Goals, and Out of Scope. 
+### Product name: ShearImage.com
+### Overview: The software will log client information, employee information, and the salon's stock of hair products. The software will also allow employees to make new appointments for clients and log hours worked.
+### Goals: The main goals of the project are as follows,
+The software must function on Windows 10
+The software must be completed by May 9th, 2024
+The software must store client, employee, and product data
+The software must be compatible with old client and employee data
+The software must create be able to create new appointments on a calendar
+
+The software, ShearImage.com will work very similarly to SalonIris but will work with Windows 10 and be updated to a more modern format than SalonIris. These updates will increase client and employee information security and allow for more ease of use by removing outdated features and making the GUI less cluttered. Old data will be manually transferred to the new software as the data will be stored differently but contain the same data.
+ 
+### Out of Scope: The software will not let employees edit other employee information, and the software will not order new products from outside the store only track how many are in the store. 
 
 ## 1.3 Product overview - this can just be a heading
 
