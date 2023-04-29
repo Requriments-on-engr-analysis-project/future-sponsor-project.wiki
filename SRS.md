@@ -112,7 +112,8 @@ Swebok edited by Bourque Pierre and Dick E. Richard Chapter 1, 11, 13
 - content from Activity 6.3.3.3 and 6.4.3.4: your set of requirements with Key, Summary, Description, (Issue) Type, Linked Issues, Priority, and Labels, in that order, plus content from the Use Case assignment: your use cases and use case diagram. 
 
 # 4. Verification 
-- content from Activity 6.5.2.2-3: your set of requirements with Key, Summary, and Verification Approach, in that order. 
+The project requirements will be verified by comparing the current state of the project with the project's requirements to see if there are any features described in the requirements that are not in the software or are not planned to be in the software. If I don't find any discrepancies I would then present the project to the project's stakeholders to get their opinions of the current state of the project. And if the stakeholders had no issues then I would continue as before, but if a stakeholder brings up an issue with the project I would then interview them to see if I can find and remedy the issue.  If I did find a discrepancy in the project when comparing the project's requirements to the project I would try to find where the issue lies and correct it by either updating the requirements or adding the missing feature to a future sprint.
+
 
 # 5. Appendices - just a heading
 
